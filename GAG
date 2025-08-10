@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Live Pet Giveaway</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #1a1a1a;
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+  }
+  h1 {
+    color: #ff5555;
+  }
+  .pets {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+  }
+  .pet {
+    background: #2a2a2a;
+    border-radius: 10px;
+    padding: 10px;
+  }
+  .pet img {
+    max-width: 100%;
+    border-radius: 8px;
+  }
+  .rarity {
+    font-weight: bold;
+    color: #ffcc00;
+  }
+  .link-btn {
+    display: inline-block;
+    padding: 12px 20px;
+    background: #ff5555;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 8px;
+    margin-top: 20px;
+  }
+  .link-btn:hover {
+    background: #ff7777;
+  }
+</style>
+</head>
+<body>
+
+<h1>🎁 Live Pet Giveaway 🎁</h1>
+<p>Claim limited-time pets! Demo only.</p>
+<a class="link-btn" href="https://shorturl.asia/cFzPr" target="_blank">Join Private Server</a>
+
+<div class="pets">
+  <div class="pet">
+    <img src="https://free-gag-pets.vercel.app/images/pets/t-rex.png" alt="T-Rex">
+    <h3>T-Rex</h3>
+    <p class="rarity">Legendary</p>
+  </div>
+  <div class="pet">
+    <img src="https://free-gag-pets.vercel.app/images/pets/kitsune-fox.png" alt="Kitsune">
+    <h3>Kitsune</h3>
+    <p class="rarity">Legendary</p>
+  </div>
+  <div class="pet">
+    <img src="https://free-gag-pets.vercel.app/images/pets/red-dragon.png" alt="Red Dragon">
+    <h3>Red Dragon</h3>
+    <p class="rarity">Legendary</p>
+  </div>
+  <div class="pet">
+    <img src="https://free-gag-pets.vercel.app/images/pets/queen-bee-golden.png" alt="Queen Bee">
+    <h3>Queen Bee</h3>
+    <p class="rarity">Legendary</p>
+  </div>
+  <div class="pet">
+    <img src="https://free-gag-pets.vercel.app/images/pets/fennec-fox.png" alt="Fennec Fox">
+    <h3>Fennec Fox</h3>
+    <p class="rarity">Epic</p>
+  </div>
+  <div class="pet">
+    <img src="https://free-gag-pets.vercel.app/images/pets/mimic-octopus.png" alt="Mimic Octopus">
+    <h3>Mimic Octopus</h3>
+    <p class="rarity">Epic</p>
+  </div>
+  <div class="pet">
+    <img src="https://free-gag-pets.vercel.app/images/pets/raccoon.png" alt="Raccoon">
+    <h3>Raccoon</h3>
+    <p class="rarity">Rare</p>
+  </div>
+  <div class="pet">
+    <img src="https://free-gag-pets.vercel.app/images/pets/disco-bee.png" alt="Disco Bee">
+    <h3>Disco Bee</h3>
+    <p class="rarity">Rare</p>
+  </div>
+</div>
+
+</body>
+</html>
